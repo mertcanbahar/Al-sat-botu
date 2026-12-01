@@ -1,5 +1,5 @@
 {
-  "cash": 2679.88105021738,
+  "cash": 1470.3335846322689,
   "closed_trades": [
     {
       "category": "tech",
@@ -146,6 +146,14 @@
       "quantity": 9.987694242542227,
       "stop_price": 155.53160681030982,
       "symbol": "USD/JPY"
+    },
+    "WMT": {
+      "category": "consumer",
+      "entry_date": "2026-11-30T00:00:00+00:00",
+      "entry_price": 130.029999,
+      "quantity": 9.30206471496713,
+      "stop_price": 121.32140608611898,
+      "symbol": "WMT"
     }
   },
   "paused": false,
