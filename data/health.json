@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-09T06:32:01.712997Z",
+  "timestamp": "2026-12-10T10:15:00.524723Z",
   "modules": [
     {
       "name": "twelvedata",
       "status": "warn",
-      "detail": "15/16 sembol",
+      "detail": "13/16 sembol",
       "code": "W-FETCH"
     },
     {
       "name": "indikator",
       "status": "warn",
-      "detail": "15 sembol"
+      "detail": "13 sembol"
     },
     {
       "name": "hacim",
       "status": "warn",
-      "detail": "9/15",
+      "detail": "8/13",
       "code": "W-VOL"
     },
     {
       "name": "kural",
       "status": "ok",
-      "detail": "12 sinyal"
+      "detail": "11 sinyal"
     },
     {
       "name": "portfoy",
