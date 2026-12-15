@@ -1,37 +1,37 @@
 {
-  "timestamp": "2026-12-12T11:46:04.985719Z",
+  "timestamp": "2026-12-15T15:58:03.061407Z",
   "modules": [
     {
       "name": "twelvedata",
       "status": "warn",
-      "detail": "13/16 sembol",
+      "detail": "12/16 sembol",
       "code": "W-FETCH"
     },
     {
       "name": "indikator",
       "status": "warn",
-      "detail": "13 sembol"
+      "detail": "12 sembol"
     },
     {
       "name": "hacim",
       "status": "warn",
-      "detail": "8/13",
+      "detail": "8/12",
       "code": "W-VOL"
     },
     {
       "name": "kural",
       "status": "ok",
-      "detail": "11 sinyal"
+      "detail": "12 sinyal"
     },
     {
       "name": "portfoy",
       "status": "ok",
-      "detail": "5 pozisyon"
+      "detail": "3 pozisyon"
     },
     {
       "name": "telegram",
       "status": "ok",
-      "detail": "bekleniyor"
+      "detail": "gonderildi"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "cash": 1470.3335846322689,
+  "cash": 4490.732134240749,
   "closed_trades": [
     {
       "category": "tech",
@@ -108,6 +108,30 @@
       "quantity": 6.136475422501727,
       "reason": "EMA20 256.1355 < EMA50 256.1632",
       "symbol": "AMZN"
+    },
+    {
+      "category": "tech",
+      "entry_date": "2026-09-30T00:00:00+00:00",
+      "entry_price": 333.019989,
+      "exit_date": "2026-12-15T00:00:00+00:00",
+      "exit_price": 328.955,
+      "pnl": -17.51515615168023,
+      "pnl_pct": -0.012206441457782935,
+      "quantity": 4.308783160712125,
+      "reason": "EMA20 345.2604 < EMA50 345.3852",
+      "symbol": "AAPL"
+    },
+    {
+      "category": "forex",
+      "entry_date": "2026-11-13T00:00:00+00:00",
+      "entry_price": 0.83535,
+      "exit_date": "2026-12-15T00:00:00+00:00",
+      "exit_price": 0.8688,
+      "pnl": 61.717821313836566,
+      "pnl_pct": 0.04004309570838571,
+      "quantity": 1845.076870368811,
+      "reason": "RSI 77.0 > 75",
+      "symbol": "USD/CHF"
     }
   ],
   "halt_resets": 0,
@@ -115,14 +139,6 @@
   "halted_marks": 0,
   "halted_since": null,
   "open_positions": {
-    "AAPL": {
-      "category": "tech",
-      "entry_date": "2026-09-30T00:00:00+00:00",
-      "entry_price": 333.019989,
-      "quantity": 4.308783160712125,
-      "stop_price": 311.2749368747298,
-      "symbol": "AAPL"
-    },
     "KO": {
       "category": "consumer",
       "entry_date": "2026-09-04T00:00:00+00:00",
@@ -130,14 +146,6 @@
       "quantity": 32.554041976879674,
       "stop_price": 85.18309356847575,
       "symbol": "KO"
-    },
-    "USD/CHF": {
-      "category": "forex",
-      "entry_date": "2026-11-13T00:00:00+00:00",
-      "entry_price": 0.83535,
-      "quantity": 1845.076870368811,
-      "stop_price": 0.8204038755083582,
-      "symbol": "USD/CHF"
     },
     "USD/JPY": {
       "category": "forex",
