@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-16T09:44:02.452491Z",
+  "timestamp": "2026-12-17T02:07:01.472006Z",
   "modules": [
     {
       "name": "twelvedata",
       "status": "warn",
-      "detail": "14/16 sembol",
+      "detail": "15/16 sembol",
       "code": "W-FETCH"
     },
     {
       "name": "indikator",
       "status": "warn",
-      "detail": "14 sembol"
+      "detail": "15 sembol"
     },
     {
       "name": "hacim",
       "status": "warn",
-      "detail": "8/14",
+      "detail": "9/15",
       "code": "W-VOL"
     },
     {
