@@ -1,5 +1,5 @@
 {
-  "cash": 4490.732134240749,
+  "cash": 1442.1620292846435,
   "closed_trades": [
     {
       "category": "tech",
@@ -139,6 +139,14 @@
   "halted_marks": 0,
   "halted_since": null,
   "open_positions": {
+    "AMZN": {
+      "category": "tech",
+      "entry_date": "2026-12-17T00:00:00+00:00",
+      "entry_price": 259.42999,
+      "quantity": 5.865894226382266,
+      "stop_price": 234.10464511565118,
+      "symbol": "AMZN"
+    },
     "KO": {
       "category": "consumer",
       "entry_date": "2026-09-04T00:00:00+00:00",
@@ -146,6 +154,14 @@
       "quantity": 32.554041976879674,
       "stop_price": 85.18309356847575,
       "symbol": "KO"
+    },
+    "USD/CHF": {
+      "category": "forex",
+      "entry_date": "2026-12-18T00:00:00+00:00",
+      "entry_price": 0.86604,
+      "quantity": 1762.9453887403542,
+      "stop_price": 0.8488697702610789,
+      "symbol": "USD/CHF"
     },
     "USD/JPY": {
       "category": "forex",
